@@ -1,3 +1,13 @@
+## [1.12.0-dev.1](https://github.com/windwanderer/morphe-patches/compare/v1.11.0...v1.12.0-dev.1) (2026-12-16)
+
+### ✨ New Features
+
+* update metservice version ([4d5e277](https://github.com/windwanderer/morphe-patches/commit/4d5e2779da3e95a10b11801d7e1a0cb9a192b7eb))
+
+### 🐛 Bug Fixes
+
+* typo error ([1623197](https://github.com/windwanderer/morphe-patches/commit/16231971fbb23164d7d64083b43530a3a0fb6ecd))
+
 ## [1.11.0](https://github.com/windwanderer/morphe-patches/compare/v1.10.0...v1.11.0) (2026-12-01)
 
 ### ✨ New Features
