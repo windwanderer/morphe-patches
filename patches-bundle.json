@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-16T04:16:29",
-  "description": "## [1.12.0](https://github.com/windwanderer/morphe-patches/compare/v1.11.0...v1.12.0) (2026-12-16)\n\n### ✨ New Features\n\n* update metservice version ([4d5e277](https://github.com/windwanderer/morphe-patches/commit/4d5e2779da3e95a10b11801d7e1a0cb9a192b7eb))\n\n### 🐛 Bug Fixes\n\n* typo error ([1623197](https://github.com/windwanderer/morphe-patches/commit/16231971fbb23164d7d64083b43530a3a0fb6ecd))",
-  "download_url": "https://github.com/windwanderer/morphe-patches/releases/download/v1.12.0/patches-1.12.0.mpp",
+  "created_at": "2026-12-16T05:14:51",
+  "description": "## [1.12.1-dev.1](https://github.com/windwanderer/morphe-patches/compare/v1.12.0...v1.12.1-dev.1) (2026-12-16)\n\n### 🐛 Bug Fixes\n\n* **stellarium:** support the 1.17.0 native license API ([47aabbb](https://github.com/windwanderer/morphe-patches/commit/47aabbb6f580d014987c43c6974e77e19253b681))",
+  "download_url": "https://github.com/windwanderer/morphe-patches/releases/download/v1.12.1-dev.1/patches-1.12.1-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.12.0"
+  "version": "1.12.1-dev.1"
 }
