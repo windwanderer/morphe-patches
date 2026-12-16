@@ -24,7 +24,7 @@ object Constants {
             // on ApkMirror or UpToDown, then the user is sent to Google search. 
             AppTarget(
                 version = "2.39.0"
-            )
+            ),
             AppTarget(
                 version = "2.37.1"
             ), 
