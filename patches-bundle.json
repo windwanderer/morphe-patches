@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-16T04:16:29",
-  "description": "## [1.12.0](https://github.com/windwanderer/morphe-patches/compare/v1.11.0...v1.12.0) (2026-12-16)\n\n### ✨ New Features\n\n* update metservice version ([4d5e277](https://github.com/windwanderer/morphe-patches/commit/4d5e2779da3e95a10b11801d7e1a0cb9a192b7eb))\n\n### 🐛 Bug Fixes\n\n* typo error ([1623197](https://github.com/windwanderer/morphe-patches/commit/16231971fbb23164d7d64083b43530a3a0fb6ecd))",
-  "download_url": "https://github.com/windwanderer/morphe-patches/releases/download/v1.12.0/patches-1.12.0.mpp",
+  "created_at": "2026-12-16T06:08:40",
+  "description": "## [1.12.1-dev.2](https://github.com/windwanderer/morphe-patches/compare/v1.12.1-dev.1...v1.12.1-dev.2) (2026-12-16)\n\n### 🐛 Bug Fixes\n\n* **stellarium:** hook getPackLocation at entry instead of wrapping return sites ([7ad8d3f](https://github.com/windwanderer/morphe-patches/commit/7ad8d3f25593d0126df29f155222be2ebd7a11f5))",
+  "download_url": "https://github.com/windwanderer/morphe-patches/releases/download/v1.12.1-dev.2/patches-1.12.1-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.12.0"
+  "version": "1.12.1-dev.2"
 }
