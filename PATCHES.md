@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.12.0** (`main`) · **5 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.12.1-dev.1** (`dev`) · **5 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -17,7 +17,7 @@
 
 ## Stellarium (com.noctuasoftware.stellarium_free)
 
-**Supported versions:** `1.16.8` `1.16.7` `1.16.5` `1.16.3`
+**Supported versions:** `1.17.0` `1.16.8` `1.16.7` `1.16.5` `1.16.3`
 
 | Patch | Details |
 |---|---|

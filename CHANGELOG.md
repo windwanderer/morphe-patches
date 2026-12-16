@@ -1,3 +1,9 @@
+## [1.12.1-dev.1](https://github.com/windwanderer/morphe-patches/compare/v1.12.0...v1.12.1-dev.1) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* **stellarium:** support the 1.17.0 native license API ([47aabbb](https://github.com/windwanderer/morphe-patches/commit/47aabbb6f580d014987c43c6974e77e19253b681))
+
 ## [1.12.0](https://github.com/windwanderer/morphe-patches/compare/v1.11.0...v1.12.0) (2026-12-16)
 
 ### ✨ New Features
